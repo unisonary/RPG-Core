@@ -14,60 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _db:
     m_keys:
-    - 27279da4-7bd2-48b0-92bf-ce5e3e25a6b6
-    - 34922246-dd24-4022-8eb9-86865595aeae
-    - 8d3fff54-7e4b-4610-ac71-6dd63a163534
-    - 7cf88465-8075-4245-b793-24aff6e00c3a
-    - f2470955-bcef-49e8-8ea1-aff1f347d963
-    - 67e2bc1b-7aed-47bc-af51-0413a304659e
-    - d02e9e23-7f55-4fcc-a221-c187caa86f8a
+    - e392d6c5-92e0-471a-888d-298ebe0e40da
     m_values:
-    - Name:
-        Key: book
-      Description:
-        Key: object
-      Icon: {fileID: 21300000, guid: 68305a92594e04079a0c1363532c1c11, type: 3}
-      RarityKey: 
-      CategoryKey: 
-    - Name:
-        Key: chest
-      Description:
-        Key: object
-      Icon: {fileID: 21300000, guid: f3f1ad241b20540bfb0f2288cb7af91a, type: 3}
-      RarityKey: 
-      CategoryKey: 
-    - Name:
-        Key: gloves
-      Description:
-        Key: object
-      Icon: {fileID: 21300000, guid: 65a2d109d0c054c0fb434c8cc01eb5ee, type: 3}
-      RarityKey: 
-      CategoryKey: 
-    - Name:
-        Key: blue sword
-      Description:
-        Key: object
-      Icon: {fileID: 21300000, guid: bbe66970ad0684898a7599780fb4eebd, type: 3}
-      RarityKey: 
-      CategoryKey: 
-    - Name:
-        Key: book 2
-      Description:
-        Key: object
-      Icon: {fileID: 21300000, guid: 6e72118e1a06249b0904126afc4491a7, type: 3}
-      RarityKey: 
-      CategoryKey: 
-    - Name:
-        Key: dagger
-      Description:
-        Key: object
-      Icon: {fileID: 21300000, guid: 2d8876de92aeb4fbbbda4db6f1570809, type: 3}
-      RarityKey: 
-      CategoryKey: 
-    - Name:
-        Key: claws
-      Description:
-        Key: object
-      Icon: {fileID: 21300000, guid: efd0f0d1c4d674efea638f63d9077c05, type: 3}
-      RarityKey: 
-      CategoryKey: 
+    - {fileID: 11400000, guid: 8f3e53e4f16aa4a3e950e5eaf1187c85, type: 2}
