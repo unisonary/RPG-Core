@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: item_DefaultItemModel_e1514b53-b121-4ee4-85d2-2825a3342412
   m_EditorClassIdentifier: 
   Name:
-    Key: default
+    Key: Iron Ore
   Description:
     Key: description
-  Icon: {fileID: 21300000, guid: 7c14a8981cb194074acf4526a454d842, type: 3}
+  Icon: {fileID: 21300000, guid: 80095a4d869244b4187d4ff292c2cb08, type: 3}
   RarityKey: 03c5a6c1-49e4-4af4-8662-d10e1286a77e
   CategoryKey: 14ed2e7d-18fb-40d4-86a0-1ab9689dd8fa
   MaxStackSize: 1

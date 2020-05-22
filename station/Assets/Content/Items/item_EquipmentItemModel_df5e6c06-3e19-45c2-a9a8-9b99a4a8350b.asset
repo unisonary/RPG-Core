@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57fb72bcd1adc4a998d7ea5f7fb7a199, type: 3}
+  m_Name: item_EquipmentItemModel_df5e6c06-3e19-45c2-a9a8-9b99a4a8350b
+  m_EditorClassIdentifier: 
+  Name:
+    Key: Reinforced leather patns
+  Description:
+    Key: description
+  Icon: {fileID: 21300000, guid: 76e89577cf4634b31a28d0f8ea32bff3, type: 3}
+  RarityKey: 03c5a6c1-49e4-4af4-8662-d10e1286a77e
+  CategoryKey: 077c6187-a4f2-4f99-a116-562e0bc7da43
+  MaxStackSize: 1
+  EquipmentType: be07d218-a62b-4c6c-b918-f4bf9b291100
