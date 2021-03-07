@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46ab6562cf4834ab288230cf04b22f3a, type: 3}
+  m_Name: item_DefaultItemModel_bcbba859-d9b8-4c3b-95ed-8bba5f6dc00a
+  m_EditorClassIdentifier: 
+  Name:
+    Key: Kunzite
+  Description:
+    Key: Rare
+  Icon: {fileID: 21300000, guid: 22078a48302de49aa92e7927706a9893, type: 3}
+  RarityKey: 4d7cf063-3cb6-4736-8812-6ab0154f9c11
+  CategoryKey: c0889d13-428d-4efa-93f1-ef1d385f4c98
+  MaxStackSize: 999
