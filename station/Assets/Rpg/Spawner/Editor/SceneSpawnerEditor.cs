@@ -6,9 +6,9 @@ using UnityEngine;
 
 namespace Station
 {
-    [CustomEditor(typeof(SceneSpawner))]
+    [CustomEditor(typeof(PersistantSceneSpawner))]
     [CanEditMultipleObjects]
-    public class SceneSpawnerEditor : UnityEditor.Editor
+    public class PersistantSceneSpawnerEditor : UnityEditor.Editor
     {
         public List<bool> _entriesStates = new List<bool>();
         private NpcDb _npcDb;
@@ -26,15 +26,9 @@ namespace Station
         {
             Cache();
             EditorGUI.BeginChangeCheck();
-
-            var spawner = (SceneSpawner) target;
+            var spawner = (PersistantSceneSpawner) target;
             SetStatesSizes(spawner);
-            //  base.DrawDefaultInspector();
-            spawner.InitMode = (InitMode) EditorGUILayout.EnumPopup("Initialization mode: ", spawner.InitMode);
-            if (spawner.InitMode == InitMode.SAVED)
-            {
-                spawner.SpawnId = EditorGUILayout.TextField("save id: ", spawner.SpawnId);
-            }
+            spawner.SpawnId = EditorGUILayout.TextField("save id: ", spawner.SpawnId);
 
             spawner.entitiesSelectionMode =
                 (EntitiesSelectionMode) EditorGUILayout.EnumPopup("Entities selection mode: ",
@@ -73,7 +67,7 @@ namespace Station
             }
         }
 
-        private void SetStatesSizes(SceneSpawner spawner)
+        private void SetStatesSizes(PersistantSceneSpawner spawner)
         {
             while (_entriesStates.Count < spawner.DataList.Data.Count)
             {
@@ -108,7 +102,7 @@ namespace Station
             return display;
         }
 
-        private void DrawEntry(int index, SceneSpawner spawner)
+        private void DrawEntry(int index, PersistantSceneSpawner spawner)
         {
             var entry = spawner.DataList.Data[index];
             var highestWeight = HighestWeight(spawner);
@@ -168,7 +162,7 @@ namespace Station
             }
         }
 
-        private int HighestWeight(SceneSpawner spawner)
+        private int HighestWeight(PersistantSceneSpawner spawner)
         {
             int highest = 0;
             foreach (var entry in spawner.DataList.Data)
